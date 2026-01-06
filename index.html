@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Launch Countdown</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Launching September 4, 2026 🚀</h1>
+
+    <div class="flip-grid">
+      <div class="flip-box">
+        <div id="months" class="value">0</div>
+        <div class="label">MONTHS</div>
+      </div>
+      <div class="flip-box">
+        <div id="days" class="value">0</div>
+        <div class="label">DAYS</div>
+      </div>
+      <div class="flip-box">
+        <div id="hours" class="value">00</div>
+        <div class="label">HOURS</div>
+      </div>
+      <div class="flip-box">
+        <div id="minutes" class="value">00</div>
+        <div class="label">MINUTES</div>
+      </div>
+      <div class="flip-box">
+        <div id="seconds" class="value">00</div>
+        <div class="label">SECONDS</div>
+      </div>
+    </div>
+
+    <div class="progress-container">
+      <div id="progressBar" class="progress-bar"></div>
+    <!-- Milestone markers -->
+  <div class="milestone" style="left:25%">25%</div>
+  <div class="milestone" style="left:50%">50%</div>
+  <div class="milestone" style="left:75%">75%</div>
+    <div id="progressText" class="progress-text"></div>
+  </div>
+  </div>
+
+  <script src="count.js">
+  </script>
+
+</body>
+</html>

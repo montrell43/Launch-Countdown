@@ -1,0 +1,112 @@
+body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(135deg, #020617, #020617);
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      text-align: center;
+      width: 90%;
+      max-width: 600px;
+    }
+
+    h1 {
+      margin-bottom: 24px;
+      font-size: 2rem;
+    }
+
+    /* FLIP CARDS */
+    .flip-grid {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 30px;
+      flex-wrap: wrap;
+    }
+
+    .flip-box {
+      background: #020617;
+      border-radius: 12px;
+      padding: 14px 18px;
+      min-width: 90px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+
+    .value {
+      font-size: 2.2rem;
+      font-weight: bold;
+      animation: flip 0.6s ease;
+    }
+
+    .label {
+      font-size: 0.75rem;
+      opacity: 0.7;
+      margin-top: 6px;
+    }
+
+    @keyframes flip {
+      0% { transform: rotateX(90deg); opacity: 0; }
+      100% { transform: rotateX(0deg); opacity: 1; }
+    }
+
+    /* PROGRESS BAR */
+    .progress-container {
+        position: relative;
+      background: #020617;
+      border-radius: 999px;
+      overflow: hidden;
+      height: 16px;
+      margin-top: 20px;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #22c55e, #4ade80);
+      transition: width 0.6s ease;
+    }
+
+    .progress-bar.pulse {
+  animation: pulse 1s infinite;
+}
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 10px #4ade80; }
+  50% { box-shadow: 0 0 20px #22c55e; }
+}
+    
+
+    milestone {
+  position: absolute;
+  top: -22px;
+  font-size: 0.8rem;
+  opacity: 0.6;
+  transform: translateX(-50%);
+  transition: transform 0.3s, scale 0.3s;
+}
+
+/* pop animation */
+.milestone.pop {
+  transform: translateX(-50%) scale(1.5);
+  opacity: 1;
+}
+
+.progress-text {
+      margin-top: 10px;
+      font-size: 0.85rem;
+      opacity: 0.8;
+    }
+
+
+    /* .countdown {
+      text-align: center;
+    }
+    .time {
+      font-size: 2rem;
+      margin-top: 10px;
+      letter-spacing: 2px;
+    } */
